@@ -1,45 +1,40 @@
 <!doctype html>
 <html lang="fa" dir="rtl">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#050713">
-<title>سهیل زارعی قینی</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@700;800;900&display=swap" rel="stylesheet">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#050611"><title>یک ورود متفاوت</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@500;700;800;900&display=swap" rel="stylesheet">
 <style>
-*{box-sizing:border-box}
-html,body{margin:0;width:100%;height:100%;overflow:hidden}
-body{display:grid;place-items:center;background:radial-gradient(ellipse at 50% 48%,#171c43 0%,#090d20 42%,#03040b 100%);color:#fff;font-family:"Vazirmatn",Tahoma,sans-serif;isolation:isolate}
-body:before{content:"";position:fixed;inset:-40%;z-index:-3;pointer-events:none;background:conic-gradient(from 0deg,transparent 0 15%,#4c3bba55 24%,transparent 34% 49%,#008d9a55 58%,transparent 68% 80%,#963b8c44 90%,transparent);filter:blur(85px);animation:orbit 30s linear infinite}
-#stars{position:fixed;inset:0;width:100%;height:100%;z-index:-2}
-.scene{perspective:1100px;padding:24px;transform-style:preserve-3d}
-.card{position:relative;padding:clamp(35px,7vw,78px) clamp(28px,7vw,90px);text-align:center;transform-style:preserve-3d;animation:cardIn 1.3s cubic-bezier(.2,.8,.2,1) both,levitate 6s ease-in-out 1.3s infinite;transition:transform .25s ease-out}
-.card:before{content:"";position:absolute;inset:0;border:1px solid #b9c9ff36;border-radius:30px;background:linear-gradient(145deg,#ffffff12,#ffffff03 52%,#8d7aff12);box-shadow:0 35px 100px #0009,0 0 70px #655bff20,inset 0 1px #ffffff38,inset 0 -18px 40px #6b5bff0b;backdrop-filter:blur(12px);transform:translateZ(-28px)}
-.card:after{content:"";position:absolute;inset:10px;border:1px solid #9deeff15;border-radius:23px;pointer-events:none;transform:translateZ(-10px)}
-h1{position:relative;margin:0;white-space:nowrap;font-size:clamp(2rem,8vw,6.1rem);line-height:1.55;font-weight:900;letter-spacing:-.035em;color:#eafaff;background:linear-gradient(180deg,#fff 4%,#e8f4ff 28%,#a9c5ff 54%,#6b80c7 76%,#e6d9ff 100%);background-clip:text;-webkit-background-clip:text;-webkit-text-fill-color:transparent;transform:translateZ(75px);filter:drop-shadow(0 2px 0 #8297d5) drop-shadow(0 5px 0 #46558f) drop-shadow(0 9px 0 #252e5b) drop-shadow(0 17px 18px #000b) drop-shadow(0 0 28px #83eaff77);animation:textGlow 4s ease-in-out infinite}
-.halo{position:absolute;width:60%;height:70%;left:20%;top:15%;border-radius:50%;background:#655bff66;filter:blur(75px);transform:translateZ(-55px);animation:pulse 4s ease-in-out infinite}
-.spark{position:absolute;width:7px;height:7px;border-radius:50%;background:#d9fbff;box-shadow:0 0 12px 4px #81eaffaa;transform:translateZ(35px);animation:twinkle 3s ease-in-out infinite}
-.spark.one{top:12%;right:13%}.spark.two{bottom:16%;left:12%;animation-delay:1.2s}.spark.three{top:20%;left:18%;animation-delay:2s}
-@keyframes orbit{to{transform:rotate(360deg)}}
-@keyframes cardIn{from{opacity:0;transform:rotateX(22deg) rotateY(-12deg) translateY(35px) scale(.86)}to{opacity:1;transform:rotateX(0) rotateY(0) translateY(0) scale(1)}}
-@keyframes levitate{0%,100%{translate:0 0;rotate:0deg}50%{translate:0 -10px;rotate:.4deg}}
-@keyframes textGlow{0%,100%{filter:drop-shadow(0 2px 0 #8297d5) drop-shadow(0 5px 0 #46558f) drop-shadow(0 9px 0 #252e5b) drop-shadow(0 17px 18px #000b) drop-shadow(0 0 22px #83eaff55)}50%{filter:drop-shadow(0 2px 0 #a2b9f4) drop-shadow(0 5px 0 #5369b4) drop-shadow(0 9px 0 #293b79) drop-shadow(0 19px 22px #000c) drop-shadow(0 0 38px #83eaffaa)}}
-@keyframes pulse{0%,100%{transform:translateZ(-55px) scale(.8);opacity:.45}50%{transform:translateZ(-55px) scale(1.25);opacity:.9}}
-@keyframes twinkle{0%,100%{opacity:.25;scale:.7}50%{opacity:1;scale:1.3}}
-@media(max-width:480px){.card{padding:28px 20px}h1{font-size:clamp(1.8rem,8vw,2.7rem)}.card:before{border-radius:22px}}
-@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}}
-</style>
-</head>
-<body>
-<canvas id="stars" aria-hidden="true"></canvas>
-<main class="scene"><section class="card" id="card"><div class="halo"></div><i class="spark one"></i><i class="spark two"></i><i class="spark three"></i><h1>سهیل زارعی قینی</h1></section></main>
+*{box-sizing:border-box}html,body{margin:0;min-height:100%;width:100%;background:#050611;color:#fff;font-family:Vazirmatn,Tahoma,sans-serif}body{overflow:hidden;background:radial-gradient(ellipse at 50% 45%,#20204c 0%,#0b1026 42%,#03040b 100%);isolation:isolate}
+#stars{position:fixed;inset:0;width:100%;height:100%;z-index:-2}.aurora{position:fixed;inset:-50%;z-index:-1;pointer-events:none;background:conic-gradient(from 30deg,transparent 0 20%,#744cff38 28%,transparent 38% 55%,#00c7d338 64%,transparent 74% 88%,#d34b9b30);filter:blur(100px);animation:orbit 35s linear infinite}
+.screen{position:fixed;inset:0;display:grid;place-items:center;padding:22px;opacity:0;visibility:hidden;transition:opacity .7s,visibility .7s}.screen.active{opacity:1;visibility:visible}
+.intro{text-align:center;width:min(760px,100%);transform:translateY(22px) scale(.96);transition:transform 1s cubic-bezier(.2,.8,.2,1)}.active .intro{transform:none}
+.kicker{font-size:clamp(.72rem,2vw,.95rem);letter-spacing:.35em;color:#9da9d8;margin-bottom:26px;text-shadow:0 0 18px #9a8cff}
+.welcome{font-size:clamp(2rem,7vw,5rem);font-weight:900;line-height:1.4;margin:0 0 38px;color:#f5f4ff;text-shadow:0 3px 0 #515a9b,0 8px 0 #252b5a,0 18px 35px #000,0 0 35px #7b8aff88;transform:perspective(700px) rotateX(8deg)}
+.start{position:relative;border:1px solid #c5caff8c;border-radius:999px;padding:17px 38px;color:#fff;font:800 clamp(1rem,3vw,1.3rem) Vazirmatn;background:linear-gradient(120deg,#6654db,#287d9e,#7253ce);background-size:200% 200%;box-shadow:0 0 0 7px #8e8cff12,0 12px 40px #5148ca66,inset 0 1px #fff8;cursor:pointer;transition:transform .25s,box-shadow .25s;animation:buttonGlow 3s ease-in-out infinite}
+.start:hover{transform:translateY(-4px) scale(1.05);box-shadow:0 0 0 10px #8e8cff19,0 18px 55px #5148ca99}.start:active{transform:scale(.97)}
+.hint{margin-top:22px;color:#858eaf;font-size:.82rem}
+.stage{width:min(1000px,100%);height:min(75vh,600px);display:grid;place-items:center;perspective:1200px;position:relative}
+.name-card{position:relative;width:min(850px,96vw);min-height:220px;display:grid;place-items:center;padding:34px 22px;text-align:center;transform-style:preserve-3d}
+.name-card:before{content:"";position:absolute;inset:0;border:1px solid #c6d6ff40;border-radius:30px;background:linear-gradient(145deg,#ffffff13,#ffffff03 55%,#7d6bff13);backdrop-filter:blur(14px);box-shadow:0 35px 100px #0009,inset 0 1px #fff4,0 0 65px #766bff22;transform:translateZ(-35px)}
+.name-card:after{content:"";position:absolute;inset:11px;border:1px solid #8ceaff20;border-radius:22px;pointer-events:none}
+.name{position:relative;z-index:2;margin:0;font-size:clamp(1.65rem,6.6vw,4.7rem);font-weight:900;line-height:1.55;white-space:normal;color:#f4f8ff;background:linear-gradient(180deg,#fff 5%,#d9edff 40%,#a7a9ff 72%,#fff 100%);background-clip:text;-webkit-background-clip:text;-webkit-text-fill-color:transparent;text-shadow:0 0 1px #fff;filter:drop-shadow(0 3px 0 #6471b6) drop-shadow(0 7px 0 #343d79) drop-shadow(0 15px 20px #000) drop-shadow(0 0 25px #83eaff88)}
+.name-card.enter .name{animation:slam .95s cubic-bezier(.15,.85,.2,1) both}
+.name-card.enter:before{animation:frameIn .95s cubic-bezier(.15,.85,.2,1) both}
+.shock{position:absolute;width:30px;height:30px;border:2px solid #a8f4ff;border-radius:50%;opacity:0;pointer-events:none}
+.name-card.enter .shock{animation:shock .8s ease-out .12s}
+.progress{position:absolute;bottom:25px;left:50%;transform:translateX(-50%);width:min(280px,65vw);height:3px;border-radius:9px;background:#ffffff20;overflow:hidden}.bar{height:100%;width:0;background:linear-gradient(90deg,#61e7ff,#b9a2ff);box-shadow:0 0 12px #80eaff}
+.counter{position:absolute;top:24px;color:#9ba6cc;font-size:.85rem;letter-spacing:.16em}
+.final{text-align:center;transform:scale(.85);transition:transform .8s cubic-bezier(.2,.8,.2,1)}.active .final{transform:scale(1)}
+.final h2{font-size:clamp(2.2rem,8vw,5.8rem);margin:0 0 35px;font-weight:900;color:#fff;text-shadow:0 4px 0 #505a9b,0 9px 0 #242b59,0 18px 35px #000,0 0 40px #a18bff}
+.creator{display:inline-block;color:#b8eaff;font-size:clamp(1rem,3vw,1.35rem);direction:ltr;text-shadow:0 0 22px #55cfff88;letter-spacing:.05em}
+.replay{display:block;margin:34px auto 0;background:transparent;border:1px solid #aeb8ed77;color:#dfe6ff;border-radius:30px;padding:10px 24px;font:700 1rem Vazirmatn;cursor:pointer}
+@keyframes orbit{to{transform:rotate(360deg)}}@keyframes buttonGlow{0%,100%{filter:brightness(1)}50%{filter:brightness(1.25)}}@keyframes slam{0%{opacity:0;transform:translateZ(-500px) rotateX(35deg) scale(.25);filter:blur(12px)}58%{opacity:1;transform:translateZ(95px) rotateX(-7deg) scale(1.12);filter:blur(0)}78%{transform:translateZ(45px) scale(.96)}100%{opacity:1;transform:translateZ(65px) scale(1)}}@keyframes frameIn{0%{opacity:0;transform:translateZ(-180px) scale(.55) rotateX(22deg)}100%{opacity:1;transform:translateZ(-35px) scale(1) rotateX(0)}}@keyframes shock{0%{opacity:.9;transform:scale(.3)}100%{opacity:0;transform:scale(22)}}@media(max-width:520px){.name-card{min-height:190px;padding:25px 16px}.name-card:before{border-radius:23px}.name-card:after{border-radius:16px}.counter{top:18px}.progress{bottom:22px}}@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}}
+</style></head>
+<body><div class="aurora"></div><canvas id="stars"></canvas>
+<section class="screen active" id="welcome"><div class="intro"><div class="kicker">A LITTLE SURPRISE</div><h1 class="welcome">آماده‌اید؟</h1><button class="start" id="go">بزن بریم کیف کنیم</button><div class="hint">برای شروع، دکمه را لمس کن</div></div></section>
+<section class="screen" id="show"><div class="stage"><div class="counter" id="counter"></div><div class="name-card" id="card"><span class="shock"></span><h2 class="name" id="name"></h2></div><div class="progress"><div class="bar" id="bar"></div></div></div></section>
+<section class="screen" id="ending"><div class="final"><h2>خوشتون اومد؟</h2><div class="creator">@N_BENYAMIN</div><button class="replay" id="again">دوباره ببینیم</button></div></section>
 <script>
-(()=>{const c=document.getElementById('stars'),x=c.getContext('2d'),card=document.getElementById('card');let w,h,dpr,stars=[];
-function resize(){dpr=Math.min(devicePixelRatio||1,2);w=innerWidth;h=innerHeight;c.width=w*dpr;c.height=h*dpr;c.style.width=w+'px';c.style.height=h+'px';x.setTransform(dpr,0,0,dpr,0,0);stars=Array.from({length:Math.min(170,Math.floor(w*h/7500))},()=>({x:Math.random()*w,y:Math.random()*h,r:Math.random()*1.5+.25,a:Math.random()*.6+.15,s:Math.random()*.24+.04,p:Math.random()*6.28}))}
-function draw(){x.clearRect(0,0,w,h);for(const q of stars){q.p+=.012;x.globalAlpha=q.a*(.6+.4*Math.sin(q.p));x.fillStyle='#d9f6ff';x.beginPath();x.arc(q.x,q.y,q.r,0,Math.PI*2);x.fill();q.y-=q.s;if(q.y<0){q.y=h;q.x=Math.random()*w}}x.globalAlpha=1;requestAnimationFrame(draw)}
-if(matchMedia('(pointer:fine)').matches){addEventListener('pointermove',e=>{const rx=(e.clientY/h-.5)*-7,ry=(e.clientX/w-.5)*9;card.style.transform='rotateX('+rx+'deg) rotateY('+ry+'deg) translateZ(8px)' });addEventListener('pointerleave',()=>card.style.transform='') }
-addEventListener('resize',resize);resize();requestAnimationFrame(draw)})();
-</script>
-</body></html>
+(()=>{const names=['سهیل زارعی قینی','حسین عبدی قینی','امیرمحمد مداحی قینی','امیر حسین حبیبی قینی','لیاولی قینی','امیر علی مولازینلی قینی','علیرضا نوری قینی','ماهان آغاسی قینی','محمد طاها الله بخش قینی'];const $=id=>document.getElementById(id);let timer=null,index=0;function show(id){document.querySelectorAll('.screen').forEach(s=>s.classList.remove('active'));$(id).classList.add('active')}function run(){clearTimeout(timer);index=0;show('show');next()}function next(){if(index>=names.length){show('ending');return}const card=$('card');card.classList.remove('enter');void card.offsetWidth;$('name').textContent=names[index];$('counter').textContent=(index+1)+' / '+names.length;card.classList.add('enter');$('bar').style.transition='none';$('bar').style.width=(index/names.length*100)+'%';requestAnimationFrame(()=>requestAnimationFrame(()=>{$('bar').style.transition='width 1.65s linear';$('bar').style.width=((index+1)/names.length*100)+'%'}));index++;timer=setTimeout(next,2050)}$('go').addEventListener('click',run);$('again').addEventListener('click',()=>{show('welcome');clearTimeout(timer)});const c=$('stars'),ctx=c.getContext('2d');let w,h,dpr,stars=[];function resize(){dpr=Math.min(devicePixelRatio||1,2);w=innerWidth;h=innerHeight;c.width=w*dpr;c.height=h*dpr;c.style.width=w+'px';c.style.height=h+'px';ctx.setTransform(dpr,0,0,dpr,0,0);stars=Array.from({length:Math.min(180,Math.floor(w*h/6500))},()=>({x:Math.random()*w,y:Math.random()*h,r:Math.random()*1.5+.25,a:Math.random()*.65+.12,p:Math.random()*6.28,s:Math.random()*.22+.04}))}function draw(){ctx.clearRect(0,0,w,h);for(const q of stars){q.p+=.014;ctx.globalAlpha=q.a*(.65+.35*Math.sin(q.p));ctx.fillStyle='#d9f6ff';ctx.beginPath();ctx.arc(q.x,q.y,q.r,0,Math.PI*2);ctx.fill();q.y-=q.s;if(q.y<0){q.y=h;q.x=Math.random()*w}}ctx.globalAlpha=1;requestAnimationFrame(draw)}addEventListener('resize',resize);resize();requestAnimationFrame(draw)})();</script></body></html>
