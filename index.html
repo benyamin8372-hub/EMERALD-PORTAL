@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#070812">
+<title>سهیل زارعی قینی</title>
+<style>
+*{box-sizing:border-box}
+html,body{margin:0;width:100%;height:100%;overflow:hidden}
+body{display:grid;place-items:center;background:#070812;color:#fff;font-family:Tahoma,"Segoe UI",sans-serif;isolation:isolate}
+body:before,body:after{content:"";position:fixed;inset:-35%;z-index:-3;pointer-events:none}
+body:before{background:conic-gradient(from 0deg,transparent 0 18%,#25206a55 25%,transparent 34% 48%,#007f8855 57%,transparent 67% 78%,#6b245b55 88%,transparent);filter:blur(75px);animation:orbit 24s linear infinite}
+body:after{inset:0;background:radial-gradient(ellipse at 50% 50%,transparent 0 20%,#070812 78%);z-index:-1}
+#stars{position:fixed;inset:0;width:100%;height:100%;z-index:-2}
+.stage{position:relative;padding:clamp(28px,6vw,72px);text-align:center}
+.stage:before{content:"";position:absolute;inset:0;border:1px solid #ffffff20;border-radius:28px;background:linear-gradient(135deg,#ffffff0b,#ffffff02 48%,#9b8cff0b);box-shadow:0 0 80px #625cff18,inset 0 0 40px #ffffff08;backdrop-filter:blur(9px);transform:perspective(900px) rotateX(2deg);animation:float 6s ease-in-out infinite}
+h1{position:relative;margin:0;font-size:clamp(2rem,7.5vw,5.7rem);font-weight:800;letter-spacing:.025em;white-space:nowrap;color:transparent;background:linear-gradient(110deg,#fff 8%,#b9c9ff 28%,#fff 46%,#83f5ed 65%,#e8c5ff 84%,#fff);background-size:220% auto;background-clip:text;-webkit-background-clip:text;filter:drop-shadow(0 0 16px #9a8cff66);animation:shine 6s ease-in-out infinite}
+.glow{position:absolute;width:55%;height:55%;left:22.5%;top:22.5%;z-index:-1;background:#655bff55;filter:blur(70px);border-radius:50%;animation:pulse 4s ease-in-out infinite}
+@keyframes orbit{to{transform:rotate(360deg)}}
+@keyframes shine{0%,100%{background-position:0% center;filter:drop-shadow(0 0 12px #9a8cff55)}50%{background-position:100% center;filter:drop-shadow(0 0 28px #8df8ef99)}}
+@keyframes pulse{0%,100%{transform:scale(.8);opacity:.45}50%{transform:scale(1.25);opacity:.9}}
+@keyframes float{0%,100%{transform:perspective(900px) rotateX(2deg) translateY(0)}50%{transform:perspective(900px) rotateX(-1deg) translateY(-8px)}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important}}
+</style>
+</head>
+<body>
+<canvas id="stars" aria-hidden="true"></canvas>
+<main class="stage"><div class="glow"></div><h1>سهیل زارعی قینی</h1></main>
+<script>
+(()=>{const c=document.getElementById('stars'),x=c.getContext('2d');let w,h,dpr,stars=[];
+function resize(){dpr=Math.min(devicePixelRatio||1,2);w=innerWidth;h=innerHeight;c.width=w*dpr;c.height=h*dpr;c.style.width=w+'px';c.style.height=h+'px';x.setTransform(dpr,0,0,dpr,0,0);stars=Array.from({length:Math.min(150,Math.floor(w*h/8500))},()=>({x:Math.random()*w,y:Math.random()*h,r:Math.random()*1.35+.25,a:Math.random()*.55+.12,s:Math.random()*.22+.04,p:Math.random()*6.28}))}
+function draw(t){x.clearRect(0,0,w,h);for(const q of stars){q.p+=.012;x.globalAlpha=q.a*(.65+.35*Math.sin(q.p));x.fillStyle='#d9e8ff';x.beginPath();x.arc(q.x,q.y,q.r,0,Math.PI*2);x.fill();q.y-=q.s;if(q.y<0){q.y=h;q.x=Math.random()*w}}x.globalAlpha=1;requestAnimationFrame(draw)}
+addEventListener('resize',resize);resize();requestAnimationFrame(draw)})();
+</script>
+</body></html>
